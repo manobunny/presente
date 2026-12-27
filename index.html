@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Um pequeno universo para você ♡</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ECRÃ 1: ENVELOPE -->
+    <section class="screen envelope-screen active" id="screen1">
+        <div class="rose rose-top">🌹</div>
+        <div class="rose rose-bottom">🌹</div>
+
+        <div class="opening-decoration">
+            <span>────── ♡ ──────</span>
+        </div>
+
+        <div class="envelope-area">
+            <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir envelope">
+                <div class="envelope-back"></div>
+                <div class="envelope-pocket">
+                    <div class="letter-inside"></div>
+                </div>
+                <div class="envelope-front"></div>
+                <div class="envelope-flap"></div>
+                <div class="wax-seal">♡</div>
+            </div>
+
+            <p class="opening-text">
+                Clique no envelope<br>
+                para abrir ♡
+            </p>
+        </div>
+
+        <div class="opening-decoration bottom-decoration">
+            <span>────── ♡ ──────</span>
+        </div>
+    </section>
+
+    <!-- ECRÃ 2: CARTA -->
+    <section class="screen letter-screen" id="screen2">
+        <div class="floating-stars" id="letterStars"></div>
+        <div class="balloons" id="balloons"></div>
+
+        <div class="letter-container">
+            <article class="paper">
+                <div class="paper-top-decoration">
+                    <span>❧</span>
+                    <span>♥</span>
+                    <span>❧</span>
+                </div>
+
+                <div class="paper-flower top-flower">🌹</div>
+                <div class="paper-flower bottom-flower">🌹</div>
+
+                <div class="paper-content">
+                    <div class="letter-text">
+                        <p>Oi, quanto tempo, é o idiota de novo hahah</p>
+
+                        <p>
+                            Antes de tudo, eu queria te parabenizar por ter se formado.
+                            Admito que fiquei bem feliz quando soube, hahaha. Soube também
+                            que passou para uma universidade; meus parabéns, eu sabia que ia conseguir.
+                        </p>
+
+                        <p>
+                            Honestamente pensei em fazer este presente quando fiquei sabendo
+                            da sua formatura, mas não sabia se te entregaria ou não; na verdade,
+                            ainda nem sei, mas senti que você merecia algo por conseguir conquistas
+                            como estas, além de meros parabéns. É óbvio, hahaha. Sei que não cabe
+                            a mim te dar um presente, mas gostaria que você visse isso algum dia.
+                        </p>
+
+                        <p>
+                            Quando eu comecei na faculdade, eu fiquei tão ansioso que nem dormi.
+                            Hahaha. Eu achei que tudo fosse virar de cabeça para baixo e acabei
+                            me assustando antes mesmo de conhecer o lugar, ou as pessoas, ou sequer
+                            ver as aulas. As aulas assustam realmente até hoje, hahaha, mas o ponto é:
+                            caso esteja insegura de começar uma nova etapa na vida, só respira fundo,
+                            dê uma chance a uma nova experiência como essa e daí é só seguir no seu ritmo.
+                            Honestamente, eu acho que você vai se sair muito bem.
+                        </p>
+
+                        <p>
+                            Sei que este é apenas o começo pra você, dá pra ver que você vai ter um
+                            futuro brilhante, gostaria de dizer também que por mais que já não nos
+                            falamos faz tempo, ainda torço por você de longe, seu bem estar e que
+                            seja feliz, às vezes eu acho esquisito, mas estou feliz que minhas orações
+                            deram certo.
+                        </p>
+
+                        <p>
+                            Parabéns mais uma vez pela pessoa que se tornou e pelas conquistas.
+                            Honestamente, minha primeira ideia era mandar flores, então pensei em
+                            como eu enviaria de verdade, sem parecer um esquisito. Como eu não
+                            descobri a resposta, eu fiz isso, não que eu tenha feito de qualquer
+                            jeito, é que foi a opção menos esquisita que achei hahahha, pois é,
+                            acordado às 3 da manhã programando, foi o menos estranho que consegui
+                            hahahha, mas não descartei a ideia das flores, então olha até o final.
+                        </p>
+                    </div>
+
+                    <div class="signature">
+                        Com carinho,
+                        <span>o idiota</span>
+                        <div class="signature-line"></div>
+                    </div>
+                </div>
+
+                <div class="paper-bottom-decoration">
+                    ❧ ───── ♥ ───── ❧
+                </div>
+            </article>
+
+            <button class="continue-button" id="goGarden" type="button">
+                Continuar ♡
+            </button>
+        </div>
+    </section>
+
+    <!-- ECRÃ 3: CÉU ESTRELADO -->
+    <section class="screen garden-screen" id="screen3">
+        <div class="moon"></div>
+        <div class="night-stars" id="nightStars"></div>
+
+        <div class="star-card" id="starCard" aria-live="polite">
+            <p id="starCardText"></p>
+            <button type="button" id="closeStarCard" aria-label="Fechar mensagem">×</button>
+        </div>
+
+        <div class="garden-message">
+            <p>Um lembrete para você...</p>
+            <h1>Você é mais forte<br>do que imagina.</h1>
+            <span>────── ✦ ──────</span>
+        </div>
+
+        <button class="garden-button" id="goSunrise" type="button">
+            Ver o que vem depois ♡
+        </button>
+
+        <p class="garden-footer">
+            Algumas estrelas guardam palavras para você. ♡
+        </p>
+    </section>
+
+    <!-- ECRÃ 4: TRANSIÇÃO DO AMANHECER -->
+    <section class="screen sunrise-screen" id="screen4">
+        <div class="sunrise-sky"></div>
+
+        <div class="sunrise-stars" id="sunriseStars">
+            <span>✦</span><span>✧</span><span>✦</span><span>✧</span><span>✦</span><span>✧</span>
+        </div>
+
+        <div class="sunrise-sun"></div>
+
+        <div class="sunrise-cloud cloud-one"></div>
+        <div class="sunrise-cloud cloud-two"></div>
+        <div class="sunrise-cloud cloud-three"></div>
+
+        <div class="sunrise-horizon"></div>
+
+        <div class="sunrise-hill hill-back"></div>
+        <div class="sunrise-hill hill-front"></div>
+
+        <div class="sunrise-text">
+            <p>e finalmente</p>
+            <h1>o presente que sempre quis dar</h1>
+        </div>
+
+        <div class="sunrise-ground"></div>
+    </section>
+
+    <!-- ECRÃ 5: JARDIM FLORIDO -->
+    <section class="screen final-garden-screen" id="screen5">
+        <div class="morning-sky"></div>
+        <div class="morning-sun"></div>
+
+        <div class="morning-cloud cloud-a"></div>
+        <div class="morning-cloud cloud-b"></div>
+        <div class="morning-cloud cloud-c"></div>
+
+        <div class="garden-final-message">
+            <p>espero que goste do presente</p>
+            <h1>que tenha sucesso em tudo que faça.<br> E, mais uma vez, parabéns, Letícia. ♡</h1>
+        </div>
+
+        <div class="garden-landscape">
+            <canvas id="gardenCanvas"></canvas>
+        </div>
+
+        <p class="final-garden-footer">
+            Com carinho, de alguém que torce por você. ♡
+        </p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
